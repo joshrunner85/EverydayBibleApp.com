@@ -239,6 +239,19 @@
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
         }
 
+        .store-badge-container-vertical {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .coming-soon-label-below {
+            color: var(--text2);
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
         /* Features Section */
         .features {
             padding: 5rem 2rem;
@@ -407,18 +420,18 @@
 
     <section class="hero">
         <div class="hero-content">
-            <h1>Study Scripture Made Simple</h1>
-            <p class="tagline">AI-powered insights at your fingertips</p>
-            <p>Explore deeper meaning in every verse with AI-generated word studies, devotionals, and study guides. All designed to help you understand Scripture better and grow in your faith.</p>
+            <h1>Finally, Bible Study That Fits Your Life</h1>
+            <p class="tagline">Stop staring at the page wondering where to start</p>
+            <p>You want to dig deeper into Scripture. But opening the Bible without a plan? That's overwhelming. Everyday Bible removes the guesswork. Get customized devotional plans that meet you where you are, study guides that answer the questions you're actually asking, and word studies that unlock the meaning behind every verse.</p>
 
             <div id="download" style="margin-top: 3rem;">
-                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; align-items: flex-start;">
                     <a href="https://apps.apple.com/us/app/everydaybible-study-made-easy/id6785305254" target="_blank" rel="noopener noreferrer" class="store-badge-link">
                         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="store-badge">
                     </a>
-                    <div class="store-badge-container coming-soon">
+                    <div class="store-badge-container-vertical">
                         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge" style="opacity: 0.5;">
-                        <div class="coming-soon-label">Coming Soon</div>
+                        <div class="coming-soon-label-below">Coming Soon</div>
                     </div>
                 </div>
             </div>
@@ -427,42 +440,42 @@
 
     <section class="features" id="features">
         <div class="features-container">
-            <h2 class="section-title">Powerful Features</h2>
+            <h2 class="section-title">Everything You Need to Go Deeper</h2>
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="feature-icon">🔤</div>
-                    <h3>Word Studies</h3>
-                    <p>Explore the original Greek and Hebrew meanings of biblical words with detailed linguistic analysis and theological insights.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">🕊️</div>
-                    <h3>Daily Devotionals</h3>
-                    <p>Start your day with thoughtfully crafted devotionals that deepen your understanding of Scripture and strengthen your faith.</p>
+                    <div class="feature-icon">📋</div>
+                    <h3>Personalized Reading Plans</h3>
+                    <p>No more "where do I even start?" Choose a reading plan that fits your goals—whether you're new to Scripture or diving deep into a specific book of the Bible.</p>
                 </div>
 
                 <div class="feature-card">
                     <div class="feature-icon">📜</div>
-                    <h3>Study Guides</h3>
-                    <p>Get AI-generated study guides for any passage, complete with discussion questions and key insights.</p>
+                    <h3>Guided Study Plans</h3>
+                    <p>Get a complete study path for any passage. Each one includes the context you need, questions that drive deeper understanding, and insights you won't find anywhere else.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔤</div>
+                    <h3>Deep Word Studies</h3>
+                    <p>Ever wonder what a word really meant in the original language? Explore the Greek and Hebrew roots, discover how different Bible translations handle the same word, and understand the weight behind it.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🕊️</div>
+                    <h3>Devotionals That Hit Different</h3>
+                    <p>Skip the generic. Get devotionals that wrestle with real Scripture, not surface-level encouragement. Thoughtful, substantial, and actually worth your time.</p>
                 </div>
 
                 <div class="feature-card">
                     <div class="feature-icon">📝</div>
-                    <h3>Notes & Highlights</h3>
-                    <p>Save your thoughts, highlight important verses, and build a personal library of spiritual insights.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">📋</div>
-                    <h3>Reading Plans</h3>
-                    <p>Stay consistent with guided reading plans that help you explore Scripture systematically over time.</p>
+                    <h3>Your Own Study Journal</h3>
+                    <p>Save your insights. Highlight the verses that speak to you. Build a personal library of what God's teaching you—and revisit it anytime.</p>
                 </div>
 
                 <div class="feature-card">
                     <div class="feature-icon">🔍</div>
-                    <h3>Search & Explore</h3>
-                    <p>Quickly find verses, search by topic, and discover connections across Scripture.</p>
+                    <h3>Search That Works</h3>
+                    <p>Find any verse in seconds. Search by topic, keyword, or reference. Discover connections you'd never find flipping through pages.</p>
                 </div>
             </div>
         </div>
@@ -470,32 +483,23 @@
 
     <section class="social-proof">
         <div class="proof-content">
-            <h2 class="section-title" style="color: var(--navy); margin-bottom: 2rem;">Trusted by Readers Worldwide</h2>
-            <div class="proof-stat">
-                <div class="stat-number">4.8★</div>
-                <div class="stat-label">App Store Rating</div>
-            </div>
-            <div class="proof-stat">
-                <div class="stat-number">10K+</div>
-                <div class="stat-label">Active Users</div>
-            </div>
-            <div class="proof-stat">
-                <div class="stat-number">100%</div>
-                <div class="stat-label">Free to Download</div>
-            </div>
+            <h2 class="section-title" style="color: var(--navy); margin-bottom: 1.5rem;">Built for Bible Students, By a Bible Student</h2>
+            <p style="font-size: 1.05rem; color: var(--text2); line-height: 1.8; max-width: 600px; margin: 0 auto;">
+                Everyday Bible was built because the available options didn't solve the real problem: knowing where to start and how to go deeper. This app exists to make Scripture study simpler, more accessible, and actually sustainable for your life.
+            </p>
         </div>
     </section>
 
     <section class="final-cta">
-        <h2>Ready to deepen your Bible study?</h2>
-        <p>Download Everyday Bible today and start exploring Scripture like never before.</p>
-        <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
+        <h2>Stop Wondering. Start Understanding.</h2>
+        <p>Download Everyday Bible and finally have a plan for your Bible study. No confusion. No wasted time. Just Scripture that makes sense.</p>
+        <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; align-items: flex-start;">
             <a href="https://apps.apple.com/us/app/everydaybible-study-made-easy/id6785305254" target="_blank" rel="noopener noreferrer" class="store-badge-link">
                 <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="store-badge">
             </a>
-            <div class="store-badge-container coming-soon">
+            <div class="store-badge-container-vertical">
                 <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge" style="opacity: 0.5;">
-                <div class="coming-soon-label">Coming Soon</div>
+                <div class="coming-soon-label-below">Coming Soon</div>
             </div>
         </div>
     </section>
