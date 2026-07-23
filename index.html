@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Everyday Bible: Study Made Simple. Explore Scripture with AI-powered insights, word studies, and devotionals designed for real-world faith.">
+    <meta name="keywords" content="Bible study app, Scripture reading, word study, devotionals, AI Bible study, Christian app, faith app">
+    <meta name="theme-color" content="#034FC0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://everydaybibleapp.com">
+    <meta property="og:title" content="Everyday Bible: Study Made Simple">
+    <meta property="og:description" content="Explore Scripture with AI-powered insights, word studies, and devotionals. Download on the App Store.">
+    <meta property="og:image" content="https://everydaybibleapp.com/og-image.jpg">
+    <meta property="og:site_name" content="Everyday Bible">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Everyday Bible: Study Made Simple">
+    <meta name="twitter:description" content="Explore Scripture with AI-powered insights. Download the app today.">
+    <meta name="twitter:image" content="https://everydaybibleapp.com/og-image.jpg">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Everyday Bible: Study Made Simple",
+        "description": "AI-powered Bible study app with word studies, devotionals, and Scripture insights",
+        "url": "https://everydaybibleapp.com",
+        "applicationCategory": "Productivity",
+        "operatingSystem": "iOS",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "200"
+        }
+    }
+    </script>
+
+    <title>Everyday Bible: Study Made Simple | AI-Powered Bible Study App</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: #034FC0;
+            --navy-mid: #1A72D8;
+            --gold: #6DB4FF;
+            --gold-light: #A8D0FF;
+            --bg: #F0F5FB;
+            --bg-section: #E0ECF8;
+            --card: #FFFFFF;
+            --text: #001A40;
+            --text2: #3A5A80;
+            --text3: #7A9BBF;
+            --border: #C8DDEF;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+            color: white;
+            padding: 1rem 2rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(3, 79, 192, 0.15);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 70px;
+            padding: 4rem 2rem;
+            background: linear-gradient(180deg, var(--bg) 0%, white 100%);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1rem;
+            color: var(--navy);
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .hero .tagline {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            color: var(--text2);
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: var(--text2);
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(3, 79, 192, 0.3);
+            margin: 0.5rem;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(3, 79, 192, 0.4);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        .store-badge-link {
+            display: inline-block;
+            transition: transform 0.3s ease;
+            text-decoration: none;
+        }
+
+        .store-badge-link:hover {
+            transform: scale(1.05);
+        }
+
+        .store-badge {
+            height: 60px;
+            width: auto;
+            max-width: 200px;
+            display: block;
+        }
+
+        .store-badge-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .store-badge-container.coming-soon {
+            cursor: not-allowed;
+        }
+
+        .coming-soon-label {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(3, 79, 192, 0.9);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--navy);
+            margin-bottom: 3rem;
+            font-weight: 800;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: var(--bg);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(3, 79, 192, 0.1);
+            border-color: var(--gold);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: var(--text2);
+            line-height: 1.7;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            padding: 3rem 2rem;
+            background: var(--bg-section);
+            text-align: center;
+        }
+
+        .proof-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .proof-stat {
+            display: inline-block;
+            margin: 1rem 2rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--text2);
+            margin-top: 0.5rem;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: clamp(1.8rem, 4vw, 2.3rem);
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .final-cta p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--gold-light);
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.8;
+        }
+
+        .copyright {
+            opacity: 0.7;
+            margin-top: 1.5rem;
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            header, .final-cta, .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">📖 Everyday Bible</div>
+            <nav class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#download">Download</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Study Scripture Made Simple</h1>
+            <p class="tagline">AI-powered insights at your fingertips</p>
+            <p>Explore deeper meaning in every verse with AI-generated word studies, devotionals, and study guides. All designed to help you understand Scripture better and grow in your faith.</p>
+
+            <div id="download" style="margin-top: 3rem;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
+                    <a href="https://apps.apple.com/us/app/everydaybible-study-made-easy/id6785305254" target="_blank" rel="noopener noreferrer" class="store-badge-link">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="store-badge">
+                    </a>
+                    <div class="store-badge-container coming-soon">
+                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge" style="opacity: 0.5;">
+                        <div class="coming-soon-label">Coming Soon</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2 class="section-title">Powerful Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔤</div>
+                    <h3>Word Studies</h3>
+                    <p>Explore the original Greek and Hebrew meanings of biblical words with detailed linguistic analysis and theological insights.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🕊️</div>
+                    <h3>Daily Devotionals</h3>
+                    <p>Start your day with thoughtfully crafted devotionals that deepen your understanding of Scripture and strengthen your faith.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>Study Guides</h3>
+                    <p>Get AI-generated study guides for any passage, complete with discussion questions and key insights.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Notes & Highlights</h3>
+                    <p>Save your thoughts, highlight important verses, and build a personal library of spiritual insights.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Reading Plans</h3>
+                    <p>Stay consistent with guided reading plans that help you explore Scripture systematically over time.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Search & Explore</h3>
+                    <p>Quickly find verses, search by topic, and discover connections across Scripture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <div class="proof-content">
+            <h2 class="section-title" style="color: var(--navy); margin-bottom: 2rem;">Trusted by Readers Worldwide</h2>
+            <div class="proof-stat">
+                <div class="stat-number">4.8★</div>
+                <div class="stat-label">App Store Rating</div>
+            </div>
+            <div class="proof-stat">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Active Users</div>
+            </div>
+            <div class="proof-stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Free to Download</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <h2>Ready to deepen your Bible study?</h2>
+        <p>Download Everyday Bible today and start exploring Scripture like never before.</p>
+        <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; align-items: center;">
+            <a href="https://apps.apple.com/us/app/everydaybible-study-made-easy/id6785305254" target="_blank" rel="noopener noreferrer" class="store-badge-link">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="store-badge">
+            </a>
+            <div class="store-badge-container coming-soon">
+                <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge" style="opacity: 0.5;">
+                <div class="coming-soon-label">Coming Soon</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="mailto:joshrunner85@gmail.com">Contact</a>
+        </div>
+        <div class="copyright">
+            © 2026 Everyday Bible. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
