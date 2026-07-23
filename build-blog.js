@@ -320,6 +320,7 @@ ${post.bodyHtml}
     schema: indexSchema,
   }) + HEADER + `
     <section class="blog-hero">
+        <img src="/assets/banner.png" alt="Everyday Bible: Study Made Simple" class="hero-banner">
         <h1>Learn to Study the Bible</h1>
         <p>Practical, no-fluff guides to help you understand Scripture, go deeper, and build a study habit that actually lasts.</p>
     </section>
@@ -376,7 +377,8 @@ header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);co
 @media(max-width:600px){.nav-links{gap:1.2rem;}.nav-links a:first-child{display:none;}}
 
 /* blog index */
-.blog-hero{max-width:800px;margin:0 auto;padding:4rem 2rem 2rem;text-align:center;}
+.blog-hero{max-width:800px;margin:0 auto;padding:3rem 2rem 2rem;text-align:center;}
+.hero-banner{display:block;max-width:440px;width:100%;height:auto;margin:0 auto 2rem;border-radius:16px;}
 .blog-hero h1{font-size:clamp(2rem,5vw,3rem);color:var(--navy);font-weight:800;margin-bottom:1rem;}
 .blog-hero p{font-size:1.15rem;color:var(--text2);max-width:600px;margin:0 auto;}
 .post-list{padding:2rem;}
