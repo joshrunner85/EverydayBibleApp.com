@@ -3,50 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Everyday Bible: Study Made Simple. Explore Scripture with AI-powered insights, word studies, and devotionals designed for real-world faith.">
-    <meta name="keywords" content="Bible study app, Scripture reading, word study, devotionals, AI Bible study, Christian app, faith app">
+    <meta name="description" content="Everyday Bible makes Bible study simple. Get personalized reading plans, guided study guides, and deep word studies—so you always know where to start and how to go deeper.">
+    <meta name="keywords" content="Bible study app, how to study the Bible, Bible study guide, word study app, Bible reading plan, devotionals, Christian app">
     <meta name="theme-color" content="#034FC0">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="canonical" href="https://everydaybibleapp.com/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://everydaybibleapp.com">
     <meta property="og:title" content="Everyday Bible: Study Made Simple">
-    <meta property="og:description" content="Explore Scripture with AI-powered insights, word studies, and devotionals. Download on the App Store.">
+    <meta property="og:description" content="Personalized reading plans, guided study guides, and deep word studies. Bible study made simple. Download on the App Store.">
     <meta property="og:image" content="https://everydaybibleapp.com/og-image.jpg">
     <meta property="og:site_name" content="Everyday Bible">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Everyday Bible: Study Made Simple">
-    <meta name="twitter:description" content="Explore Scripture with AI-powered insights. Download the app today.">
+    <meta name="twitter:description" content="Personalized reading plans, study guides, and deep word studies. Bible study made simple.">
     <meta name="twitter:image" content="https://everydaybibleapp.com/og-image.jpg">
 
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
+        "@type": "MobileApplication",
         "name": "Everyday Bible: Study Made Simple",
-        "description": "AI-powered Bible study app with word studies, devotionals, and Scripture insights",
+        "description": "Bible study app with personalized reading plans, guided study guides, and deep word studies.",
         "url": "https://everydaybibleapp.com",
-        "applicationCategory": "Productivity",
+        "applicationCategory": "LifestyleApplication",
         "operatingSystem": "iOS",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "ratingCount": "200"
-        }
+        "installUrl": "https://apps.apple.com/us/app/everydaybible-study-made-easy/id6785305254"
     }
     </script>
 
-    <title>Everyday Bible: Study Made Simple | AI-Powered Bible Study App</title>
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What makes Everyday Bible different from other Bible apps?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Most Bible apps just give you the text. Everyday Bible gives you a path. You get personalized reading plans so you always know where to start, guided study guides that walk you through understanding a passage, and deep word studies that unlock the original meaning behind the words."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "I'm new to the Bible. Is this app for me?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Absolutely. Everyday Bible was built specifically for people who want to study Scripture but don't know where to begin. The reading plans and step-by-step study guides remove the guesswork so you can start with confidence."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is a word study?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A word study explores the original Greek or Hebrew word behind an English translation—what it meant, how it was used, and how different Bible translations handle it. It helps you understand the fuller weight and meaning of a verse."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What devices does the app work on?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Everyday Bible is available now on iPhone and iPad through the Apple App Store. An Android version is coming soon."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I get started?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Download the app from the App Store, choose a reading plan that fits your goals, and begin. You can dig into any verse with a study guide or word study whenever you want to go deeper."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <title>Everyday Bible: Study Made Simple | Bible Study App</title>
 
     <style>
         * {
@@ -308,6 +350,59 @@
             line-height: 1.7;
         }
 
+        /* FAQ */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .faq-item[open] {
+            border-color: var(--gold);
+        }
+
+        .faq-item summary {
+            font-weight: 700;
+            color: var(--navy);
+            cursor: pointer;
+            font-size: 1.08rem;
+            list-style: none;
+            position: relative;
+            padding-right: 2rem;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            position: absolute;
+            right: 0;
+            top: -2px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            font-weight: 400;
+        }
+
+        .faq-item[open] summary::after {
+            content: "−";
+        }
+
+        .faq-item p {
+            margin-top: 1rem;
+            color: var(--text2);
+            line-height: 1.7;
+        }
+
         /* Social Proof */
         .social-proof {
             padding: 3rem 2rem;
@@ -412,8 +507,9 @@
             <div class="logo">📖 Everyday Bible</div>
             <nav class="nav-links">
                 <li><a href="#features">Features</a></li>
-                <li><a href="#download">Download</a></li>
+                <li><a href="/blog/">Blog</a></li>
                 <li><a href="#faq">FAQ</a></li>
+                <li><a href="#download">Download</a></li>
             </nav>
         </div>
     </header>
@@ -490,6 +586,58 @@
         </div>
     </section>
 
+    <section class="features" id="from-blog" style="background: var(--bg);">
+        <div class="features-container">
+            <h2 class="section-title">Learn to Study the Bible</h2>
+            <p style="text-align:center; color: var(--text2); max-width: 600px; margin: -1.5rem auto 3rem; font-size: 1.05rem;">Free, practical guides to help you go deeper—whether you're just starting or have been reading for years.</p>
+            <div class="features-grid">
+                <a class="feature-card" href="/blog/how-to-study-the-bible-beginners-guide/" style="text-decoration:none; color:inherit;">
+                    <h3>How to Study the Bible: A Beginner's Guide</h3>
+                    <p>A simple, repeatable process for choosing a passage, understanding it, and applying it—starting today.</p>
+                </a>
+                <a class="feature-card" href="/blog/why-bible-word-studies-matter/" style="text-decoration:none; color:inherit;">
+                    <h3>Why Word Studies Matter (And How to Do Them)</h3>
+                    <p>Unlock the Greek and Hebrew behind the text—without getting lost in technical language.</p>
+                </a>
+                <a class="feature-card" href="/blog/how-to-choose-bible-reading-plan/" style="text-decoration:none; color:inherit;">
+                    <h3>How to Choose a Bible Reading Plan</h3>
+                    <p>Pick a plan that fits your life, and learn how to keep going when you fall behind.</p>
+                </a>
+            </div>
+            <div style="text-align:center; margin-top: 2.5rem;">
+                <a href="/blog/" class="cta-button" style="padding: 0.85rem 2rem; font-size: 1rem;">Read the Blog</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="faq" style="background: white;">
+        <div class="features-container" style="max-width: 800px;">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>What makes Everyday Bible different from other Bible apps?</summary>
+                    <p>Most Bible apps just give you the text. Everyday Bible gives you a path. You get personalized reading plans so you always know where to start, guided study guides that walk you through understanding a passage, and deep word studies that unlock the original meaning behind the words.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>I'm new to the Bible. Is this app for me?</summary>
+                    <p>Absolutely. Everyday Bible was built specifically for people who want to study Scripture but don't know where to begin. The reading plans and step-by-step study guides remove the guesswork so you can start with confidence.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What is a word study?</summary>
+                    <p>A word study explores the original Greek or Hebrew word behind an English translation—what it meant, how it was used, and how different Bible translations handle it. It helps you understand the fuller weight and meaning of a verse.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What devices does the app work on?</summary>
+                    <p>Everyday Bible is available now on iPhone and iPad through the Apple App Store. An Android version is coming soon.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I get started?</summary>
+                    <p>Download the app from the App Store, choose a reading plan that fits your goals, and begin. You can dig into any verse with a study guide or word study whenever you want to go deeper.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
     <section class="final-cta">
         <h2>Stop Wondering. Start Understanding.</h2>
         <p>Download Everyday Bible and finally have a plan for your Bible study. No confusion. No wasted time. Just Scripture that makes sense.</p>
@@ -506,6 +654,7 @@
 
     <footer>
         <div class="footer-links">
+            <a href="/blog/">Blog</a>
             <a href="/terms">Terms of Service</a>
             <a href="/privacy">Privacy Policy</a>
             <a href="mailto:joshrunner85@gmail.com">Contact</a>
