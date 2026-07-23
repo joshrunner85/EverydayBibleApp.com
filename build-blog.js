@@ -187,6 +187,8 @@ function head({ title, desc, keywords, canonical, ogType, schema }) {
     <meta name="twitter:description" content="${escapeHtml(desc)}">
 
     <title>${escapeHtml(title)}</title>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="stylesheet" href="/blog/blog.css">
     ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ''}
 </head>
@@ -196,7 +198,7 @@ function head({ title, desc, keywords, canonical, ogType, schema }) {
 const HEADER = `
     <header>
         <div class="header-content">
-            <a href="/" class="logo">📖 Everyday Bible</a>
+            <a href="/" class="logo"><img src="/assets/logo.png" alt="Everyday Bible logo" class="logo-mark"><span>Everyday Bible</span></a>
             <nav class="nav-links">
                 <a href="/#features">Features</a>
                 <a href="/blog/">Blog</a>
@@ -366,7 +368,8 @@ html{scroll-behavior:smooth;}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.7;color:var(--text);background:var(--bg);}
 header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:#fff;padding:1rem 2rem;position:sticky;top:0;z-index:1000;box-shadow:0 2px 8px rgba(3,79,192,.15);}
 .header-content{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;}
-.logo{font-size:1.4rem;font-weight:700;color:#fff;text-decoration:none;}
+.logo{font-size:1.4rem;font-weight:700;color:#fff;text-decoration:none;display:flex;align-items:center;gap:.6rem;}
+.logo-mark{width:36px;height:36px;border-radius:9px;}
 .nav-links{display:flex;gap:2rem;}
 .nav-links a{color:#fff;text-decoration:none;font-size:.95rem;font-weight:500;transition:opacity .3s;}
 .nav-links a:hover{opacity:.8;}

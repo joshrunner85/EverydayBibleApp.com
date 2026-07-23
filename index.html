@@ -9,6 +9,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="canonical" href="https://everydaybibleapp.com/">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -148,6 +150,26 @@
             font-size: 1.5rem;
             font-weight: 700;
             letter-spacing: -0.5px;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .logo-mark {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .hero-banner {
+            display: block;
+            max-width: 440px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 2rem;
+            border-radius: 16px;
         }
 
         .nav-links {
@@ -504,7 +526,10 @@
 <body>
     <header>
         <div class="header-content">
-            <div class="logo">📖 Everyday Bible</div>
+            <a href="/" class="logo">
+                <img src="/assets/logo.png" alt="Everyday Bible logo" class="logo-mark">
+                <span>Everyday Bible</span>
+            </a>
             <nav class="nav-links">
                 <li><a href="#features">Features</a></li>
                 <li><a href="/blog/">Blog</a></li>
@@ -516,6 +541,7 @@
 
     <section class="hero">
         <div class="hero-content">
+            <img src="/assets/banner.png" alt="Everyday Bible: Study Made Simple" class="hero-banner">
             <h1>Finally, Bible Study That Fits Your Life</h1>
             <p class="tagline">Stop staring at the page wondering where to start</p>
             <p>You want to dig deeper into Scripture. But opening the Bible without a plan? That's overwhelming. Everyday Bible removes the guesswork. Get customized devotional plans that meet you where you are, study guides that answer the questions you're actually asking, and word studies that unlock the meaning behind every verse.</p>
